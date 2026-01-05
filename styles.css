@@ -1,0 +1,218 @@
+/* Estilos generales */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f8ff; /* Fondo claro y agradable */
+}
+
+.scoreboard {
+    display: flex;
+    flex-wrap: wrap; /* Permitir que los equipos se ajusten en pantallas pequeñas */
+    justify-content: space-between;
+    width: 90%;
+    max-width: 600px;
+    border: 2px solid #000;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para darle profundidad */
+    background-color: #ffffff; /* Fondo blanco para contraste */
+}
+
+.team {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    min-width: 250px; /* Asegurar que los equipos no se encojan demasiado */
+}
+
+.team-blue {
+    background-color: #007bff;
+    color: white;
+}
+
+.team-red {
+    background-color: #dc3545;
+    color: white;
+}
+
+.team-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    border: none;
+    background: transparent;
+    color: inherit;
+    margin-bottom: 10px;
+    outline: none;
+    width: 100%;
+}
+
+.team-name::placeholder {
+    color: rgba(255, 255, 255, 0.7); /* Placeholder con opacidad */
+}
+
+.team-blue .team-name {
+    color: white;
+}
+
+.team-red .team-name {
+    color: white;
+}
+
+.score {
+    font-size: 4rem;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: scale(1.05); /* Efecto de zoom al pasar el mouse */
+}
+
+.increment-blue {
+    background-color: #0056b3;
+    color: white;
+}
+
+.reset-blue {
+    background-color: #6c757d;
+    color: white;
+}
+
+.increment-red {
+    background-color: #b32d3a;
+    color: white;
+}
+
+.reset-red {
+    background-color: #6c757d;
+    color: white;
+}
+
+.increment-blue:hover,
+.increment-red:hover {
+    background-color: #004494;
+}
+
+.reset-blue:hover,
+.reset-red:hover {
+    background-color: #5a6268;
+}
+
+.timer-controls {
+    margin-top: 20px;
+    text-align: center;
+    padding: 20px;
+    border: 2px solid #000;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 600px;
+}
+
+#timer-input {
+    padding: 10px;
+    font-size: 1rem;
+    border: 2px solid #007bff;
+    border-radius: 5px;
+    width: 150px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#timer-display {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 20px 0;
+    color: #333;
+}
+
+#start-button {
+    background-color: #28a745;
+    color: white;
+}
+
+#stop-button {
+    background-color: #ffc107;
+    color: white;
+}
+
+#resume-button {
+    background-color: #17a2b8;
+    color: white;
+}
+
+#start-button:hover {
+    background-color: #218838;
+}
+
+#stop-button:hover {
+    background-color: #e0a800;
+}
+
+#resume-button:hover {
+    background-color: #138496;
+}
+
+/* Media Queries para dispositivos pequeños */
+@media (max-width: 768px) {
+    .scoreboard {
+        flex-direction: column; /* Cambiar a diseño vertical en pantallas pequeñas */
+        align-items: center;
+    }
+
+    .team {
+        min-width: 100%; /* Asegurar que los equipos ocupen todo el ancho */
+        padding: 15px;
+    }
+
+    .score {
+        font-size: 3rem; /* Reducir el tamaño del puntaje */
+    }
+
+    button {
+        padding: 8px 16px; /* Reducir el tamaño de los botones */
+        font-size: 0.9rem;
+    }
+
+    #timer-input {
+        width: 100%; /* Asegurar que el campo de entrada ocupe todo el ancho */
+    }
+
+    #timer-display {
+        font-size: 2.5rem; /* Reducir el tamaño del cronómetro */
+    }
+}
+
+@media (max-width: 480px) {
+    .score {
+        font-size: 2.5rem; /* Reducir aún más el tamaño del puntaje */
+    }
+
+    button {
+        padding: 6px 12px; /* Ajustar el tamaño de los botones */
+        font-size: 0.8rem;
+    }
+
+    #timer-display {
+        font-size: 2rem; /* Ajustar el tamaño del cronómetro */
+    }
+}

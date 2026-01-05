@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marcador de Puntos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="scoreboard">
+        <div class="team team-blue">
+            <input type="text" class="team-name" id="team-blue-name" placeholder="Equipo Azul">
+            <div class="score" id="score-blue">0</div>
+            <button class="increment-blue">+1</button>
+            <button class="reset-blue">Reset</button>
+        </div>
+        <div class="team team-red">
+            <input type="text" class="team-name" id="team-red-name" placeholder="Equipo Rojo">
+            <div class="score" id="score-red">0</div>
+            <button class="increment-red">+1</button>
+            <button class="reset-red">Reset</button>
+        </div>
+    </div>
+    <div class="timer-controls">
+        <input type="text" id="timer-input" placeholder="Tiempo (mm:ss)">
+        <button id="start-button">Iniciar Cronómetro</button>
+        <button id="stop-button">Detener Cronómetro</button>
+        <button id="resume-button">Reanudar Cronómetro</button>
+        <div id="timer-display">0:00</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
